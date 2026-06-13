@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>溶解の視覚的実験シミュレーター</title>
+    <style>
+        body { font-family: sans-serif; display: flex; flex-direction: column; align-items: center; background: #f0f4f8; }
+        canvas { border: 2px solid #333; background: #e0f2fe; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        .controls { margin-top: 15px; display: flex; gap: 10px; }
+        button { padding: 10px 20px; font-size: 16px; cursor: pointer; border-radius: 5px; border: none; background: #0284c7; color: white; transition: 0.2s; }
+        button:hover { background: #0369a1; }
+        .stats { margin-top: 10px; font-size: 18px; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <h1>【実験】溶媒・溶質・溶液シミュレーター</h1>
+    <canvas id="experimentCanvas" width="600" height="400"></canvas>
+    
+    <div class="controls">
+        <button id="addSoluteBtn">溶質（塩）を投入する</button>
+        <button id="stirBtn">かき混ぜる（拡散を加速）</button>
+        <button id="resetBtn">リセット</button>
+    </div>
+    <div class="stats" id="statusText">状態: 溶媒（水）のみ</div>
+
+    <script src="dist/app.js"></script>
+</body>
+</html>

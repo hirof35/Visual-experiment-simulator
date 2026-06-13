@@ -1,0 +1,16 @@
+{
+  "name": "visual-experiment-simulator",
+  "version": "1.0.0",
+  "description": "",
+  "main": "dist/app.js",
+  "scripts": {
+    "build": "tsc app.ts --outDir dist",
+    "dev": "tsc app.ts --outDir dist --watch"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
